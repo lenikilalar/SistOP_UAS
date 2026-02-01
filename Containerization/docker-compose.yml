@@ -1,0 +1,19 @@
+services:
+  web-server:
+    image: nginx:alpine
+    container_name: uas-web-container
+    ports:
+      - "9000:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
+    restart: always
+
+  db-server:
+    image: mysql:8.0
+    container_name: uas-db-container
+    environment:
+      MYSQL_ROOT_PASSWORD: password_uas_123
+      MYSQL_DATABASE: db_uas_sistop
+    ports:
+      - "3306:3306"
+    restart: always

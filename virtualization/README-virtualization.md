@@ -1,0 +1,1 @@
+![Alternative text describing the image](./screenshots/Screenshot%202026-02-01%20001347.png)
